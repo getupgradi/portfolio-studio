@@ -1,0 +1,12 @@
+Yassine Amrani (CV d'exemple, personne fictive)
+Né le 14/03/2005 - Célibataire - CIN: EE000000
+Adresse: 12 Rue Exemple, Daoudiate, Marrakech
+Email: yassine.amrani@exemple.ma
+Élève ingénieur en génie électrique, 4e année, ENSA Marrakech (2023-2028)
+Projets:
+- Maison connectée: éclairage commandé depuis un téléphone. ESP32, C++. Projet de 3e année.
+- Suiveur solaire: un panneau qui tourne avec le soleil. Arduino, 2 servomoteurs.
+- Armoire électrique d'un atelier: schémas et choix des protections. AutoCAD Electrical.
+Stage: 1 mois en bureau d'études à Marrakech, été 2026.
+Langues: arabe, français, anglais
+Cherche un stage de 2 mois à partir de juin 2027.

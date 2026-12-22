@@ -1,0 +1,12 @@
+Salma Bennis (fictional example CV)
+Email: salma.bennis@exemple.ma | github.com/salma-exemple
+Born on 02/09/2004, single
+2nd year student, web development, EST Fes (2025-2027)
+No professional experience yet.
+Projects:
+- Bus Fes: a web page that shows bus lines and stops on a map. JavaScript, Leaflet.
+- Library app for my school: borrow and return books. PHP, MySQL. Built with 2 classmates.
+- Weather bot on Telegram, Python.
+Skills: HTML, CSS, JavaScript, PHP, MySQL, Python, Git
+Languages: Arabic, French, English
+Looking for an internship of 2 months from April 2027.

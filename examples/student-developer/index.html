@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Salma Bennis, web development student in Fes</title>
+<meta name="description" content="Second-year web development student at EST Fes. Looking for a 2 month internship from April 2027.">
+<meta property="og:title" content="Salma Bennis, web development student in Fes">
+<meta property="og:description" content="Three projects and an open internship slot from April 2027.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800;900&display=swap">
+<style>
+:root{--red:#D4202F;--ink:#111;--soft:#555;--g:#EDEFEF}
+*{box-sizing:border-box;margin:0}
+body{font:400 1.08rem/1.6 Overpass,"Segoe UI",sans-serif;color:var(--ink);background:#fff}
+.w{max-width:1100px;margin:auto;padding:0 24px}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+h1{font-weight:900;font-size:clamp(2.5rem,6.6vw,5.2rem);line-height:1.02;letter-spacing:-.025em;max-width:15ch;margin:20px 0 26px;text-wrap:balance}
+header.w{padding-block:44px 56px}
+.who{font-weight:600}
+.now{display:inline-block;background:var(--red);color:#fff;font-weight:600;padding:12px 18px;border-radius:4px}
+.now+a{margin-inline-start:20px;font-weight:600}
+.line{background:var(--g);padding:56px 0}
+.map{position:relative;display:grid;grid-template-columns:repeat(4,1fr)}
+.map:before{content:"";position:absolute;left:12.5%;right:12.5%;top:30px;height:12px;background:var(--red)}
+.stop{position:relative;background:none;border:0;font:800 1.15rem/1.25 Overpass,"Segoe UI",sans-serif;color:inherit;cursor:pointer;padding:74px 10px 10px;text-align:center}
+.stop:before{content:"";position:absolute;left:50%;top:20px;width:32px;height:32px;margin-left:-16px;border-radius:50%;background:#fff;border:7px solid var(--ink)}
+.bus{position:absolute;top:-22px;left:12.5%;width:74px;margin-left:-37px;transition:left .7s cubic-bezier(.3,.8,.3,1);z-index:2}
+.stop[aria-selected=true]{color:var(--red)}
+.p{max-width:62ch;margin:34px auto 0;background:#fff;border-radius:6px;padding:30px 32px}
+.p h2{font-size:1.7rem;line-height:1.15;margin-bottom:10px}
+.p small{display:block;margin-top:14px;font-size:1rem;font-weight:600;color:var(--soft)}
+.js .p[hidden]{display:none}
+.w.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;padding-block:64px}
+h2{font-weight:900;font-size:1.7rem;margin-bottom:12px}
+.end{background:var(--ink);color:#fff;padding:60px 0}
+.end a{font-weight:900;font-size:clamp(1.4rem,4.4vw,2.8rem);overflow-wrap:anywhere}
+.end p{margin-top:18px}.end p a{font-size:1.1rem;font-weight:600}
+@media(max-width:700px){.map{grid-template-columns:1fr;padding-inline-start:8px}.map:before{left:22px;right:auto;top:30px;bottom:30px;width:12px;height:auto}.stop{text-align:start;padding:23px 10px 13px 64px}.stop:before{left:20px;top:50%;margin-top:-16px;margin-left:-8px}.bus{display:none}.stop[aria-selected=true]:before{background:var(--red)}.two{grid-template-columns:1fr;gap:32px}.now+a{display:block;margin:18px 0 0}.p{padding:24px 22px}}
+@media(prefers-reduced-motion:reduce){.bus{transition:none}}
+</style>
+</head>
+<body>
+<header class="w">
+  <p class="who">Salma Bennis, web development student in Fes</p>
+  <h1>I build web apps for places I know: my city's buses, my school's library.</h1>
+  <a class="now" href="mailto:salma.bennis@exemple.ma?subject=Internship">Internship, 2 months from April 2027</a><a href="https://github.com/salma-exemple">See my code</a>
+</header>
+<main>
+<div class="line"><div class="w">
+  <div class="map" role="tablist" aria-label="Projects">
+    <svg class="bus" id="bus" viewBox="0 0 74 44" aria-hidden="true"><rect x="2" y="2" width="70" height="32" rx="6" fill="#111"/><path d="M8 9h14v11H8zM26 9h14v11H26zM44 9h22v11H44z" fill="#fff"/><circle cx="18" cy="35" r="7" fill="#111" stroke="#EDEFEF" stroke-width="3"/><circle cx="56" cy="35" r="7" fill="#111" stroke="#EDEFEF" stroke-width="3"/></svg>
+    <button class="stop" role="tab" aria-selected="true" aria-controls="p0">Bus Fes</button>
+    <button class="stop" role="tab" aria-selected="false" aria-controls="p1">School library</button>
+    <button class="stop" role="tab" aria-selected="false" aria-controls="p2">Weather bot</button>
+    <button class="stop" role="tab" aria-selected="false" aria-controls="p3">Next: your team</button>
+  </div>
+  <div class="p" id="p0" role="tabpanel"><h2>Bus lines and stops on one map</h2><p>A web page that shows the bus lines of Fes and where each one stops.</p><small>JavaScript, Leaflet</small></div>
+  <div class="p" id="p1" role="tabpanel"><h2>Borrow a book, bring it back</h2><p>An app that tracks borrowed and returned books at my school. Built with 2 classmates.</p><small>PHP, MySQL</small></div>
+  <div class="p" id="p2" role="tabpanel"><h2>The weather, in Telegram</h2><p>A bot you message to get the weather.</p><small>Python</small></div>
+  <div class="p" id="p3" role="tabpanel"><h2>This stop is free</h2><p>I am looking for an internship of 2 months, from April 2027. It would be my first work experience.</p><small><a href="mailto:salma.bennis@exemple.ma?subject=Internship">Write to me</a></small></div>
+</div></div>
+<div class="w two">
+  <div><h2>Studies</h2><p>Web development, EST Fes, 2025 to 2027. I am in my 2nd year.</p></div>
+  <div><h2>What I work with</h2><p>HTML, CSS, JavaScript, PHP, MySQL, Python and Git. I speak Arabic, French and English.</p></div>
+</div>
+</main>
+<footer class="end"><div class="w"><a href="mailto:salma.bennis@exemple.ma">salma.bennis@exemple.ma</a><p><a href="https://github.com/salma-exemple">github.com/salma-exemple</a></p></div></footer>
+<script>
+document.documentElement.classList.add('js');
+const t=[...document.querySelectorAll('.stop')],p=[...document.querySelectorAll('.p')],b=document.getElementById('bus');
+const go=i=>{t.forEach((x,j)=>{x.setAttribute('aria-selected',j===i);x.tabIndex=j===i?0:-1;p[j].hidden=j!==i});b.style.left=(12.5+25*i)+'%'};
+t.forEach((x,i)=>{x.onclick=()=>go(i);x.onkeydown=e=>{const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(d){e.preventDefault();const n=(i+d+4)%4;go(n);t[n].focus()}}});go(0);
+</script>
+</body></html>
